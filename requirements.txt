@@ -1,0 +1,13 @@
+numpy==1.25.2
+pandas==2.2.2
+scikit-learn==1.3.2
+scikit-image==0.21.0
+matplotlib==3.8.1
+joblib==1.3.1
+# OpenCV is optional for this assignment. Installing via pip on macOS
+# can fail due to wheel/platform mismatches. If you need OpenCV,
+# prefer installing it through conda (recommended) or install a
+# compatible pip wheel manually (example: pip install opencv-python).
+
+# Optional: create slides with python
+python-pptx==0.6.21

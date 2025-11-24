@@ -1,0 +1,41 @@
+# Python virtual environment
+.venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Jupyter
+*.ipynb
+
+# Data and outputs (do not commit raw data or large outputs)
+data/raw/
+data/raw_subset/
+data/processed/
+output/
+output_debug/
+output_full/
+figures/
+
+# Model artifacts
+*.joblib
+*.pkl
+
+# System
+.DS_Store
+
+# Secrets
+~/.kaggle/
+*.env
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+output/
+data/processed/
+data/raw/*
+*.ipynb
